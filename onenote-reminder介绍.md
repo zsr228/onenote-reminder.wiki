@@ -1,4 +1,4 @@
-### 起源：
+### 起源
 * onenote自带插件需要付费使用，于是想基于onenote记录的内容自己开发一个reminder插件(onenote-reminder)；
 
 ### onenote-reminder
